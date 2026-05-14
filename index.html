@@ -80,7 +80,7 @@
       <div class="about-grid">
         <div class="about-text">
           <p>我是一名拥有 <strong>5 年经验</strong>的前端工程师，目前在 <strong>ByteWave Technology</strong> 担任高级前端工程师，负责核心产品线的架构设计与技术选型。</p>
-          <p>热衷于探索 Web 技术的前沿边界——从 <strong>WebAssembly</strong> 到 <strong>WebGPU</strong>，从微前端架构到边缘渲染。我相信优秀的前端工程师不只是写页面，而是构建用户与技术之间的桥梁。</p>
+          <p>热衷于探索 AI 与前端技术的交汇——从 <strong>AI Agent 编排</strong>到 <strong>LLM 工具调用</strong>，从 WebAssembly 到边缘渲染。我相信优秀的前端工程师不只是写页面，而是构建用户与智能之间的桥梁。</p>
           <p>工作之余，维护着几个开源项目，累计获得 <strong>3.2K+ GitHub Stars</strong>，并在掘金平台分享技术文章。</p>
         </div>
         <div class="about-terminal">
@@ -164,15 +164,15 @@
         </div>
         <div class="project-card tilt-card" data-tilt>
           <div class="project-image">
-            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
-              <span class="project-icon">🎨</span>
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+              <span class="project-icon">🤖</span>
             </div>
           </div>
           <div class="project-info">
-            <h3 class="project-name">PixelForge</h3>
-            <p class="project-desc">基于 WebAssembly 的在线图片编辑器。使用 Rust 编译至 WASM 实现滤镜算法，支持图层操作、批量处理与导出。</p>
+            <h3 class="project-name">AgentFlow</h3>
+            <p class="project-desc">可视化 AI Agent 编排平台。拖拽式构建多 Agent 协作流水线，支持 LLM 工具调用、RAG 检索、记忆管理与流式输出，内置 20+ 预置节点。</p>
             <div class="project-tech">
-              <span>Rust</span><span>WebAssembly</span><span>Canvas</span><span>Web Workers</span><span>IndexedDB</span>
+              <span>React 18</span><span>LangChain.js</span><span>WebSocket</span><span>Zustand</span><span>React Flow</span>
             </div>
             <div class="project-links">
               <a href="#" class="project-link">🔗 在线体验</a>
@@ -182,15 +182,15 @@
         </div>
         <div class="project-card tilt-card" data-tilt>
           <div class="project-image">
-            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
-              <span class="project-icon">🔧</span>
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);">
+              <span class="project-icon">💬</span>
             </div>
           </div>
           <div class="project-info">
-            <h3 class="project-name">PerfScope</h3>
-            <p class="project-desc">前端性能监控 SDK。采集 FCP/LCP/CLS 等核心指标，Long Task 分析与内存泄漏检测，支持自定义上报策略。</p>
+            <h3 class="project-name">ChatCore</h3>
+            <p class="project-desc">开源 AI 对话框架。支持多模型接入（OpenAI / Claude / 本地模型）、流式 SSE 响应、Function Calling、会话分支与导出，提供即插即用的 React 组件。</p>
             <div class="project-tech">
-              <span>Performance API</span><span>RxJS</span><span>IndexedDB</span><span>Web Vitals</span>
+              <span>Next.js</span><span>TypeScript</span><span>SSE</span><span>Prisma</span><span>OpenAI SDK</span>
             </div>
             <div class="project-links">
               <a href="#" class="project-link">🔗 NPM</a>
@@ -217,8 +217,9 @@
               <span class="timeline-date">2024.03 - 至今</span>
             </div>
             <ul class="timeline-duties">
+              <li>主导 <strong>AgentFlow</strong> AI Agent 编排平台前端架构，基于 React Flow 实现拖拽式 Agent 工作流编辑器，集成 LangChain.js 工具调用与流式 SSE 响应</li>
+              <li>开源项目 <strong>ChatCore</strong> 作者，提供多模型 AI 对话 React 组件库，支持 Function Calling、RAG 检索增强与会话记忆管理，获 1.2K+ GitHub Stars</li>
               <li>主导 <strong>VizFlow</strong> 低代码平台前端架构设计，基于 React 18 + TypeScript + Module Federation 构建微前端架构，支撑 6 个业务子应用的独立部署与协同</li>
-              <li>推动组件库 <strong>Reakit</strong> 从 0 到 1，搭建 Monorepo 工程体系（Lerna + pnpm + Changesets），覆盖 60+ 企业级组件，接入 3 条业务线</li>
               <li>性能优化专项：通过虚拟滚动、代码分割、图片懒加载等策略，将 SPA 首屏加载从 3.8s 降至 0.9s，Lighthouse 评分从 42 提升至 92</li>
               <li>引入 E2E 测试框架 Playwright，编写 500+ 用例，线上缺陷率降低 45%</li>
             </ul>
